@@ -25,11 +25,11 @@ Data-Cleanser/
 │   ├── 05_outliers_after.png
 │   ├── 06_cleaned_distributions.png
 │   └── 07_correlation_heatmap.png
-├── Data_Cleanser_PR_simple_english.ipynb
-├── Project_Report.docx
+├── Data_Cleanser_PR.ipynb
+├── Data_Cleanser_Report.pdf
 ├── README.md
 ├── Theory_Concepts.pdf
-├── cleaned_patient_health_records.csv
+
 ```
 
 ## 🗂️ Dataset
