@@ -9,6 +9,11 @@ Load the data, find missing values and extreme readings, fix them and save a cle
 The target is `disease_risk` (1 = high risk, 0 = low risk), a binary classification problem.
 
 ---
+# 🎥 Video Explanation
+
+[![Watch the video](https://img.youtube.com/vi/hGUGVRVwXQM/hqdefault.jpg)](https://youtu.be/hGUGVRVwXQM)
+
+**[▶️ Or click here to watch directly](https://youtu.be/hGUGVRVwXQM)**
 
 ## 📁 Project Structure
 ```
